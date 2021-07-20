@@ -21,4 +21,4 @@ Any string field at any level of the JSON recipe can replaced with a **fillin fi
 
 Fillin fields can be applied to any field, regardless of its original name, as long as the value is a single string. The `$requirements` field is removed from the filled-in JSON value before the recipe is loaded by Minecraft.
 
-See the [sample code](samplecode) for concrete examples.
+See the [sample code](Sample-Code) for concrete examples.
